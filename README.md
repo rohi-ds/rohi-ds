@@ -12,7 +12,7 @@
 
 I'm a second-year **Economics & Finance student at University College Dublin**, specialising in mathematics and statistics, with an interest in quantitative trading, financial markets and technology.
 
-I enjoy turning mathematical ideas into practical tools — from researching trading strategies and building market analytics dashboards to developing platforms that solve everyday problems.
+I enjoy turning mathematical ideas into practical tools. From researching trading strategies and building market analytics dashboards to developing platforms that solve everyday problems.
 
 - **Markets:** quantitative trading, derivatives, macro and market microstructure.
 - **Research:** statistical modelling, systematic strategies, forecasting and risk.
