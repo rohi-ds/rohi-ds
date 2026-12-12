@@ -48,10 +48,11 @@ I enjoy turning mathematical ideas into practical tools. From researching tradin
 
 | | |
 | :--- | :--- |
-| **WorldQuant International Quant Championship** | 2nd in Ireland · Top 15% globally |
+| **WorldQuant International Quant Championship** | 2nd in Ireland · Top 15% globally out of 200k+ teams |
+| **Cambridge Battlecode** | Peak 53rd, top 8 in UK · Top 7% globally |
+| **Euronext Trading Competition** | 3rd in Ireland · 7,500+  participants across Europe |
 | **UCD Student Managed Fund** | Macro analysis and market research |
-| **Irish Student Managed Fund** | Quantitative finance |
-| **RITCxDublin** | Trading simulation, quantitative execution and risk management |
+| **Irish Student Managed Fund** | Regional Director for Quant Finance |
 
 ## 05 / Current research interests
 
