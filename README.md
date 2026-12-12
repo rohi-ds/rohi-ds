@@ -16,7 +16,7 @@ I enjoy turning mathematical ideas into practical tools. From researching tradin
 
 - **Markets:** quantitative trading, derivatives, macro and market microstructure.
 - **Research:** statistical modelling, systematic strategies, forecasting and risk.
-- **Building:** founder of [ScoutByRohi](https://scoutbyrohi.com), a free Irish career opportunity platform, with 500+ students actively using it.
+- **Building:** founder of [ScoutByRohi](https://scoutbyrohi.com), a free Irish career opportunity platform with 500+ students actively using it.
 - **Open to:** quantitative research, trading and markets internships and industrial placements.
 
 ## 02 / Selected projects
